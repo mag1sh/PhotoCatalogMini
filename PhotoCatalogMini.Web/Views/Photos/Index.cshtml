@@ -33,6 +33,10 @@ else
 					<td>@string.Join(", ", photo.Categories)</td>
 					<td>@photo.Location</td>
 					<td>@photo.Description</td>
+					<td>
+						<a asp-action="Edit" asp-route-id="@photo.PhotoId" class="btn btn-sm btn-outline-primary">Редактирай</a>
+						<a asp-action="Delete" asp-route-id="@photo.PhotoId" class="btn btn-sm btn-outline-danger">Изтрий</a>
+					</td>
 				</tr>
 			}
 		</tbody>
