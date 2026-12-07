@@ -1,0 +1,15 @@
+﻿@model DeletePhotoViewModel
+@{
+		ViewData["Title"] = "Изтриване на снимка";
+}
+
+<h1>Изтриване на снимка</h1>
+
+<p>
+	Сигурни ли сте, че искате да изтриете снимката <strong>@Model.Title</strong>? от @Model.PhotographerName?
+</p>
+
+<form asp-action="Delete" asp-route-id="@Model.PhotoId" method="post">
+	<button type="submit" class="btn btn-danger">Изтрий</button>
+	<a asp-action="Index" class="btn btn-secondary">Отказ</a>
+</form>
