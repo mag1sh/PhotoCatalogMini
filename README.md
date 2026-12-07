@@ -22,11 +22,19 @@
 
 \-Страница /Photos показва заглавие, фотограф, категории, място и описание
 
-\-Форма за добавяне на снимка (/Photos/Create) с валидация
+\-Форма за добавяне на снимка със собствен валидационен атрибут (StartsWithUppercase)
 
 \-CreatePhotoViewModel в Web и CreatePhotoDto в Services
 
 \-Фотографите и категориите се намират по име, а ако ги няма, се създават
+
+\-Проверка за дубликат (заглавие и фотограф) чрез ExistsAsync в сървиса
+
+\-AutoMapper (v14.0.0) за преобразуване от CreatePhotoViewModel към CreatePhotoDto
+
+\-Antiforgery защита чрез глобален филтър AutoValidateAntiforgeryTokenAttribute
+
+\-
 
 
 
