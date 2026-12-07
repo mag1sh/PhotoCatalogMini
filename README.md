@@ -34,7 +34,11 @@
 
 \-Antiforgery защита чрез глобален филтър AutoValidateAntiforgeryTokenAttribute
 
-\-
+\-Редактиранр на снимка (/Photos/Edit) с валидация и проверка за дубликат
+
+\-Изтриване на снимка с потвърждение (POST) и antiforgery защита
+
+\-PhotoEditDto в Services, EditPhotoViewModel и DeletePhotoViewModel в Web
 
 
 
