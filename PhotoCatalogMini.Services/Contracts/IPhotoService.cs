@@ -1,10 +1,4 @@
-﻿using PhotoCatalogMini.Data.Entities;
-using PhotoCatalogMini.Services.DTOs.Photos;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using PhotoCatalogMini.Services.DTOs.Photos;
 
 namespace PhotoCatalogMini.Services.Contracts
 {
@@ -12,5 +6,6 @@ namespace PhotoCatalogMini.Services.Contracts
     {
         Task<List<PhotoListDto>> GetAll();
         Task CreateAsync(CreatePhotoDto dto);
+        Task<bool> ExistsAsync(string title, string photographerName);
     }
 }

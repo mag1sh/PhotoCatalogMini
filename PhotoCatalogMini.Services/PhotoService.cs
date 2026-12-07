@@ -83,5 +83,11 @@ namespace PhotoCatalogMini.Services
             _context.Photos.Add(photo);
             await _context.SaveChangesAsync();
         }
+
+        public async Task<bool> ExistsAsync(string title, string photographerName)
+        {
+            return await _context.Photos
+                                 .AnyAsync(p => p.Title == title && p.Photographer.Name == photographerName);
+        }
     }
 }
