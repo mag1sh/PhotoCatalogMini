@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using PhotoCatalogMini.Web.Validation;
 
 namespace PhotoCatalogMini.Web.ViewModels.Photos
 {
@@ -7,6 +8,7 @@ namespace PhotoCatalogMini.Web.ViewModels.Photos
         [Display(Name = "Заглавие на снимката")]
         [Required(ErrorMessage = "Заглавието е задължително.")]
         [StringLength(100, ErrorMessage = "Заглавието може да е до 100 символа.")]
+        [StartWithUppercase(ErrorMessage = "Заглавието трябва да започва с главна буква.")]
         public string Title { get; set; } = string.Empty;
 
         [Display(Name = "Фотограф")]
