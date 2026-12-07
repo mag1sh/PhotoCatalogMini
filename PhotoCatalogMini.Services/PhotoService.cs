@@ -65,11 +65,12 @@ namespace PhotoCatalogMini.Services
             await _context.SaveChangesAsync();
         }
 
-        public async Task<PhotoListDto?> GetByIdAsync(Guid id)
+       
+        public async Task<PhotoEditDto?> GetByIdAsync(Guid id)
         {
             return await _context.Photos
                 .Where(p => p.PhotoId == id)
-                .Select(p => new PhotoListDto
+                .Select(p => new PhotoEditDto
                 {
                     PhotoId = p.PhotoId,
                     Title = p.Title,

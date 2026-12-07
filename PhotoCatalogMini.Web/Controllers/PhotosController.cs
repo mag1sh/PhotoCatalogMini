@@ -47,7 +47,7 @@ namespace PhotoCatalogMini.Web.Controllers
                 return View(model);
             }
 
-            var dto = _mapper.Map<CreatePhotoDTO>(model);
+            var dto = _mapper.Map<CreatePhotoDto>(model);
             dto.Title = dto.Title.Trim();
             dto.PhotographerName = dto.PhotographerName.Trim();
             dto.Location = dto.Location.Trim();
