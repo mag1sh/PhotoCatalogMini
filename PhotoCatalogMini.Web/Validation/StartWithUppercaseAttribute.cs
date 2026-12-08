@@ -13,7 +13,7 @@ namespace PhotoCatalogMini.Web.Validation
             }
 
             var first = text.Trim()[0];
-            if (!char.IsUpper(first) || char.IsUpper(first))
+            if (!char.IsLetter(first) || char.IsUpper(first))
             {
                 return ValidationResult.Success;
             }

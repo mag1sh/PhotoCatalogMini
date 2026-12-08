@@ -16,7 +16,7 @@ namespace PhotoCatalogMini.Web.ViewModels.Photos
         [StringLength(100, ErrorMessage = "Фотографът може да е до 100 символа.")]
         public string PhotographerName { get; set; } = string.Empty;
 
-        [Display(Name = "Категория (разделени със запетая")]
+        [Display(Name = "Категория (разделени със запетая)")]
         [Required(ErrorMessage = "Въведи поне една категория.")]
         public string Categories { get; set; } = string.Empty;
 
