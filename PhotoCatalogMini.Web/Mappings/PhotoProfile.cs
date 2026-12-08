@@ -10,8 +10,8 @@ namespace PhotoCatalogMini.Web.Mappings
         {
             CreateMap<CreatePhotoViewModel, CreatePhotoDto>().ForMember(d => d.Categories, o => o.Ignore());
             CreateMap<EditPhotoViewModel, PhotoEditDto>().ForMember(d => d.Categories, o => o.Ignore());
-            CreateMap<PhotoListDto, EditPhotoViewModel>().ForMember(d => d.Categories, o => o.MapFrom(s => string.Join(", ", s.Categories)));
-            CreateMap<PhotoListDto, DeletePhotoViewModel>();
+            CreateMap<PhotoEditDto, EditPhotoViewModel>().ForMember(d => d.Categories, o => o.MapFrom(s => string.Join(", ", s.Categories)));
+            CreateMap<PhotoEditDto, DeletePhotoViewModel>();
         }
     }
 }
